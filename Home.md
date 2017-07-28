@@ -1,10 +1,10 @@
-# Welcome to the pvp-mode wiki!
+# Welcome to the PvP-Mode wiki!
 
-This wiki provides info on the features, commands and related aspects of the pvp-mode mod. It is updated as the mod develops.
+This wiki provides info on the features, commands and related aspects of the PvP-Mode mod. It is updated as the mod develops.
 
 # Objectives
 
-* Main objective is to create two distinguishable gameplay modes for players on a server: PvP and no-PvP (default). This is based on the notion that players consciously make a choice between either of these modes when they play on a minecraft server and we want to offer players in either of these modes the best experience.
+* Main objective is to create and manage two distinguishable gameplay modes for players on a server: PvP-Mode ON and OFF. This is based on the notion that players usually consciously make a choice for their gameplay to be PvP or non-PvP focussed, and this can change on a regular but not very frequent basis. Dependent on this choice they will plan and undertake quite different activities and the nature of their (roleplay) interaction with other players can differ very significantly. We want to offer players in either of these gameplay modes the best experience.
 
 Other, derived objectives are:
 
@@ -12,11 +12,11 @@ Other, derived objectives are:
 
 * Provide a better, more predictable, gameplay environment for all players. It must become safer for players who do not wish to engage in PvP combat, and more challenging for players who wish to engage in PvP combat. 
 
-* Strongly reduce the work from server staff involved with meddling disputes about many PvP related issues that occur between players. A side effect is that also the number of rules used to manage pvp should decrease.
+* Strongly reduce the work from server staff involved with meddling disputes about many PvP related issues that occur between players. A side effect is that also the number of rules used to manage PvP should decrease.
 
 # Main features
 
-* Enables players to toggle their PvP Mode ON or OFF.
+* Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
 * Enables users to see the PvP Mode of all players in-game.
 * Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF. HOLD: Performance unverified!
