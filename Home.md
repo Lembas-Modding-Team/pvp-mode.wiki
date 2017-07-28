@@ -16,16 +16,21 @@ Other, derived objectives are:
 
 # Main features
 
-* Enables players to toggle their pvp mode on or off.
-* Enables operators to override pvp mode status.
-* Enables users to see the pvp mode of all players in-game.
+* Enables players to toggle their PvP Mode ON or OFF.
+* Enables operators to override PvP Mode status.
+* Enables users to see the PvP Mode of all players in-game.
+* Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF. HOLD: Performance unverified!
 
 # Commands
 
-* /pvp : main command, returns '/pvp <on:off> [player]'
-* /pvp on/off : sets pvp mode to on/off
-* /pvp on/off playername : sets pvp mode of playername to on/off ; only for server operators
-* /pvplist : shows a list of playernames with red or green coloured names for players with pvp mode on respectively off
+* /pvp : Main command, returns '/pvp <on:off> [player]'.
+* /pvp on/off : Sets PvP Mode to ON/OFF.
+* /pvp on/off playername : Sets PvP Mode of playername to ON/OFF. Only for server operators.
+* /pvplist : Shows a list of playernames with their current PvP Mode status. Red coloured names for players with PvP Mode ON, and green for PvP Mode OFF.
+
+# Config
+
+Info to be added.
 
 # Additional info
 
