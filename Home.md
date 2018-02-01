@@ -24,7 +24,8 @@ Other, derived objectives are:
 
 ## Planned
 * _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes._
-* _Force PvP Mode OFF when players change gamemode or acquire flight. (Planned)_
+* _Force PvP Mode OFF when players change gamemode or acquire flight._
+* _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots._
 * _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
 
