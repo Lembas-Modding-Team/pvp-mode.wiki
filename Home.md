@@ -23,10 +23,10 @@ Other, derived objectives are:
 * Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF. HOLD: Performance unverified!
 
 ## Planned
-* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes._
+* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown/warmup times are 60/20 minutes._
 * _Force PvP Mode OFF when players change gamemode or acquire flight._
-* _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots._
-* _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players._
+* _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots. Recommended are 1 armour item and 2-3 active slot items._
+* _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players in the /pvplist. Recommended settings are an accuracy of 8-16 chunks and a refresh rate of once per 10-30 seconds._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
 
 # Commands
