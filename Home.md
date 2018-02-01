@@ -16,10 +16,17 @@ Other, derived objectives are:
 
 # Main features
 
+## Implemented
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
 * Enables users to see the PvP Mode of all players in-game.
 * Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF. HOLD: Performance unverified!
+
+## Planned
+* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes._
+* _Force PvP Mode OFF when players change gamemode or acquire flight. (Planned)_
+* _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players._
+* _Configurable registration of 'Who-hit-first' events, for server staff to use._
 
 # Commands
 
@@ -35,4 +42,4 @@ Info to be added.
 # Additional info
 
 Original idea and description of the mod: [PvP Mode v2 - functional description](https://www.dropbox.com/s/kazfhqrkvbr5yf3/PvP%20Mode%20-%20version%202.docx?dl=0).
-This document will updated with new insights and planned features as the mod develops.
+This document will updated with new insights and planned features as the mod develops. It is currently under heavy revision for a v3 release.
