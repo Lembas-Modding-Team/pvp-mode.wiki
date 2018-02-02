@@ -20,7 +20,7 @@ Other, derived objectives are:
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
 * Enables users to see the PvP Mode of all players in-game.
-* Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF. HOLD: Performance unverified!
+* Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF.
 
 ## Planned
 * _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown/warmup times are 60/20 minutes._
