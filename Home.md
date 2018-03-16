@@ -28,6 +28,7 @@ Other, derived objectives are:
 * _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots. Recommended are 1 armour item and 2-3 active slot items._
 * _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players in the /pvplist. Recommended settings are an accuracy of 8-16 chunks and a refresh rate of once per 10-30 seconds._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
+* _A system to limit the use of gear in PvP to specified items dependent on player alignment. Examples: 1) If player has positive alignment with Mordor, use of any elven gear will disable PvP. 2) Only if player has over +500 alignment with Rohan, player can use Marshall armour in PvP. 3) Use of any piece of mithril gear will disable PvP._
 
 # Commands
 
