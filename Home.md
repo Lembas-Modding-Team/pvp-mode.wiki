@@ -25,7 +25,7 @@ Other, derived objectives are:
 * A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded to units of 64 blocks (4 chunks).
 
 ## Planned
-* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown and warmup times are 15-60 respectively 5 - 20 minutes, in teh same order of magnitude as the base value for the cooldown timer for fast transport with the LOTRmod._
+* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown and warmup times are 15-60 respectively 5 - 20 minutes, in the same order of magnitude as the base value for the cooldown timer for fast transport with the LOTRmod._
 * _Configurable accuracy, refresh rate and unit of measure for the distance shown in the player radar function. Units of measure are to be determined._
 * _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots. Recommended are 1 armour item and 2-3 active slot items._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
