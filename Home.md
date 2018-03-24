@@ -19,15 +19,15 @@ Other, derived objectives are:
 ## Implemented
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
-* Enables users to see the PvP Mode of all players in-game.
+* Enables users to see the PvP Mode of all players in-game via /pvplist.
 * Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF.
-* When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF.
+* When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
+* A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded to units of 64 blocks (4 chunks).
 
 ## Planned
-* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown/warmup times are 60/20 minutes._
-* _The /pvplist must indicate when players with PvP Mode ON have gamemode 1 or flight enabled._
+* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown and warmup times are 15-60 respectively 5 - 20 minutes, in teh same order of magnitude as the base value for the cooldown timer for fast transport with the LOTRmod._
+* _Configurable accuracy, refresh rate and unit of measure for the distance shown in the player radar fucntion. Units of measure are to be determined._
 * _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots. Recommended are 1 armour item and 2-3 active slot items._
-* _Enable a blurred player radar for players with PvP Mode ON, providing info on approximate distance between players in the /pvplist. Recommended settings are an accuracy of 8-16 chunks and a refresh rate of once per 10-30 seconds._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
 * _A system to limit the use of gear in PvP to specified items dependent on player alignment. Examples: 1) If player has positive alignment with Mordor, use of any elven gear will disable PvP. 2) Only if player has over +500 alignment with Rohan, player can use Marshall armour in PvP. 3) Use of any piece of mithril gear will disable PvP._
 
