@@ -33,9 +33,8 @@ Other, derived objectives are:
 
 # Commands
 
-* /pvp : Main command, returns '/pvp <on:off> [player]'.
-* /pvp on/off : Sets PvP Mode to ON/OFF.
-* /pvp on/off playername : Sets PvP Mode of playername to ON/OFF. Only for server operators.
+* /pvp : Toggles the PvP mode of the command user.
+* /pvp [playername] : Toggles the PvP mode of the specified player. Only for server operators.
 * /pvplist : Shows a list of playernames with their current PvP Mode status. Red coloured names for players with PvP Mode ON, and green for PvP Mode OFF.
 
 # Config
