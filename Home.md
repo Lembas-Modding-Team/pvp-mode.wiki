@@ -23,10 +23,10 @@ Other, derived objectives are:
 * Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF.
 * When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
 * A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded to units of 64 blocks (4 chunks).
+* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity radar and set the radar accuracy. Default settings are: 900 and 300 seconds for the timers, enabled radar and 4 chunk accuracy.
 
 ## Planned
-* _Configurable cooldown and warmup times, incl. in-game chat notifications upon PvP Mode changes. Recommended cooldown and warmup times are 15-60 respectively 5 - 20 minutes, in the same order of magnitude as the base value for the cooldown timer for fast transport with the LOTRmod._
-* _Configurable accuracy, refresh rate and unit of measure for the distance shown in the player radar function. Units of measure are to be determined._
+* _Configurable refresh rate and unit of measure for the distance shown in the player radar function. Units of measure are to be determined._
 * _Configurable item drops upon knockout: instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their active slots. Recommended are 1 armour item and 2-3 active slot items._
 * _Configurable registration of 'Who-hit-first' events, for server staff to use._
 * _A system to limit the use of gear in PvP to specified items dependent on player alignment. Examples: 1) If player has positive alignment with Mordor, use of any elven gear will disable PvP. 2) Only if player has over +500 alignment with Rohan, player can use Marshall armour in PvP. 3) Use of any piece of mithril gear will disable PvP._
