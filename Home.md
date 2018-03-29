@@ -42,5 +42,5 @@ Info to be added.
 
 # Additional info
 
-Original idea and description of the mod: [PvP Mode v2 - functional description](https://www.dropbox.com/s/kazfhqrkvbr5yf3/PvP%20Mode%20-%20version%202.docx?dl=0).
-This document will updated with new insights and planned features as the mod develops. It is currently under heavy revision for a v3 release.
+Original idea and description of the mod: [PvP Mode v3 - functional description](https://www.dropbox.com/s/ese010mvy6p9dtv/PvP%20Mode%20-%20version%203.docx?dl=0).
+This document will updated with new insights and planned features as the mod develops.
