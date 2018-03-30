@@ -33,7 +33,8 @@ Other, derived objectives are:
 
 # Commands
 * /pvp : Toggles the PvP mode of the command user.
-* /pvp [playername] : Toggles the PvP mode of the specified player. Only for server operators.
+* /pvpcancel : Cancels a /pvp toggle provided the warmup time hasn't passed.
+* /pvpadmin [playername] : Toggles the PvP mode of the specified player. Only for server operators.
 * /pvplist : Shows a list of playernames with their current PvP Mode status and the player proximity for players with PvP Mode ON. Text format is in red for players with PvP Mode ON, and green for PvP Mode OFF.
 
 # Config
