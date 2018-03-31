@@ -20,7 +20,8 @@ Other, derived objectives are:
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
 * Enables users to see the PvP Mode of all players in-game via /pvplist.
-* Enables to make hired NPCs of the LOTRmod to not attack players with PvP Mode OFF.
+* Prevents hired NPCs of players with PvP Mode OFF to attack other players and their hired NPCs.
+* Prevents hired NPCs of players with PvP Mode ON to attack players with PvP Mode OFF, and their hired NPCs.
 * When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
 * A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded up to units of 64 blocks (4 chunks).
 * Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity radar and set the radar accuracy. Default settings are: 900 and 300 seconds for the timers, enabled radar and 4 chunk accuracy.
