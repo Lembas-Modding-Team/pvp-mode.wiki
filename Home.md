@@ -46,6 +46,19 @@ Configurable settings (with default values):
 * Radar=true
 * "Warmup (seconds)"=300
 
+# Permission nodes
+
+Nodes are accessible by both Essentials plugin and the ForgeEssentials mod.
+
+Operator level permissions:
+* pvpmode.command.pvpadmin
+
+Player level permissions:
+* pvpmode.pvpcancel
+* pvpmode.pvpcommand
+* pvpmode.pvphelp
+* pvpmode.pvplistcommand
+
 # Additional info
 
 Original idea and description of the mod: [PvP Mode v3 - functional description](https://www.dropbox.com/s/ese010mvy6p9dtv/PvP%20Mode%20-%20version%203.docx?dl=0).
