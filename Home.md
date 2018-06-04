@@ -4,7 +4,7 @@ This wiki provides info on the features, commands and related aspects of the PvP
 
 # Objectives
 
-* Main objective is to create and manage two distinguishable gameplay modes for players on a server: PvP-Mode ON and OFF. This is based on the notion that players usually consciously make a choice for their gameplay to be PvP or non-PvP focussed, and this can change on a regular but not very frequent basis. Dependent on this choice they will plan and undertake quite different activities and the nature of their (roleplay) interaction with other players can differ very significantly. We want to offer players in either of these gameplay modes the best experience.
+* Main objective is to create and manage two distinguishable gameplay modes for players on LOTRmodded minecraft servers: PvP-Mode ON and OFF. This is based on the notion that players usually consciously make a choice for their gameplay to be PvP or non-PvP focussed, and this can change on a regular but not very frequent basis. Dependent on this choice they will plan and undertake quite different activities and the nature of their (roleplay) interaction with other players can differ very significantly. We want to offer players in either of these gameplay modes the best experience.
 
 Other, derived objectives are:
 
@@ -16,6 +16,11 @@ Other, derived objectives are:
 
 # Main features
 
+## Requirements
+* Minecraft 1.7.10
+* Forge 1.7.10-10.13.4.1614 (-1588 is likely to work as well)
+* Java 8
+
 ## Implemented
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
@@ -24,7 +29,7 @@ Other, derived objectives are:
 * Prevents hired NPCs of players with PvP Mode ON to attack players with PvP Mode OFF, and their hired NPCs.
 * When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
 * A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded up to units of 100 blocks.
-* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity radar and set the radar accuracy. Default settings are: 900 and 300 seconds for the timers, enabled radar and 4 chunk accuracy.
+* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity radar and set the radar accuracy.
 * A combat logger, registering when which player or hired unit hit which other player or hired unit with what weapon.
 
 ## Planned
