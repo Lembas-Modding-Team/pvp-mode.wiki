@@ -67,16 +67,16 @@ Configurable settings (with default values):
 
 # Permission nodes
 
-Nodes are accessible by both Essentials plugin and the ForgeEssentials mod.
+Nodes are accessible by both the ForgeEssentials mod and the plugins Essentials, PermissionsEx and GroupManager.
 
 Operator level permissions:
-* command.pvpadmin
-* command.pvpconfig
+* pvpmode.command.pvpcommandadmin
+* pvpmode.command.pvpcommandconfig
 
 Player level permissions:
-* command.pvp
-* command.pvphelp
-* command.pvplist
+* pvpmode.command.pvpcommand
+* pvpmode.command.pvpcommandhelp
+* pvpmode.command.pvpcommandlist
 
 # Additional info
 
