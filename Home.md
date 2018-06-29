@@ -28,8 +28,8 @@ Other, derived objectives are:
 * Prevents hired NPCs of players with PvP Mode OFF to attack other players and their hired NPCs.
 * Prevents hired NPCs of players with PvP Mode ON to attack players with PvP Mode OFF, and their hired NPCs.
 * When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
-* A player proximity radar: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded up to units of 100 blocks.
-* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity radar and set the radar accuracy.
+* Player proximity intelligence: Players with PvP Mode ON get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded up to units of 100 blocks. This simulates the availability of 'little birds' or spies in the field, providing intelligence to the player.
+* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity info and set its accuracy.
 * A combat logger, registering when which player or hired unit hit which other player or hired unit with what weapon. The config provides options to select csv or simple log files, and definition of field separators.
 * Blocking of use of /pvp and any teleportation within a set time after initiation of PvP combat. This holds for Fast transport by the LOTRmod. Blocking of other means of teleportation depends on a command blacklist which can be defined in the config.
 * Item drops upon knockout: Instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their hotbar slots. The number of each can be defined in the config. Recommended values are 1-2 armour item and 2-4 hotbar items. For this to be effective, gamerule keepInventory must be set to true.
