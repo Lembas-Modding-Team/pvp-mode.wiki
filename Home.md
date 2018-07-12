@@ -84,6 +84,7 @@ Work has been defined for v2.0.0-BETA, which has no expected release date yet. T
 * /pvplist [count] : Shows the first [count] players of the list.
 * /pvphelp : Displays commands with brief explanation and values of configuration options.
 * /pvphelp [command] : Displays more detailed information on the specified [command].
+
 Only for server operators:
 * /pvpadmin [player] : Toggles the PvP mode of the specified [player].
 * /pvpadmin info [player] : Displays PvP status information of specified [player].
