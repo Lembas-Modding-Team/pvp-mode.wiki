@@ -60,8 +60,10 @@ More specific info is provided below.
 ### SuffixForge Compatibility
 * A configurable option to prevent items marked with 'Soulbound' to be dropped when the partial inventory loss feature is enabled.
 
-### Server Management
+### Utilities and Server Management
+* Full tab-completion support for all commands.
 * Various customisable settings for the abovementioned features in the general config file for the mod: 'pvp-mode.cfg'.
+* Global chat messages are now prefixed with a configurable prefix.
 
 ## Planned
 This list only shows main features. More detailed additions and improvements can be found in the issues dealt with in the GitHub workspace. With all new features, we strive for optimal configurability by server management.
@@ -105,7 +107,8 @@ Configurable settings (with default values):
 * "Command blacklist"=
 * "Enable partial inventory loss"= true
 * Various settngs to control drops of each of the 3 types of inventory, separately configurable for death events caused by PvE or PvP.
-* Various sttings to control compatibility with other mods that may be installed on a server.
+* Various settings to control compatibility with other mods that may be installed on a server.
+* Settings to control global chat message format for the mod.
 
 # Permission nodes
 Nodes are accessible by both the ForgeEssentials mod and the plugins Essentials, PermissionsEx and GroupManager.
