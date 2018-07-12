@@ -50,7 +50,7 @@ More specific info is provided below.
 * To help server management manage and communicate on the enemy biomes feature, the mod creates three files in the root folder of the server: 'lotr_mod_biome_ids.txt', 'extended_enemy_biomes.txt' and 'default_enemy_biomes_map.png'.
 * Players can optionally drop their skulls when killed with a weapon with "headhunter" even if keepInventory is on.
 
-### cSiegeMode mod Compatibility
+### SiegeMode mod Compatibility
 * The PvP mode is forced to on upon entering sieges.
 * The partial inventory loss doesn't apply for players in sieges.
 * PvP logging can be disabled for players in a siege.
@@ -76,18 +76,27 @@ Work has been defined for v2.0.0-BETA, which has no expected release date yet. T
 # Commands
 * /pvp : Toggles the PvP mode of the command user.
 * /pvp cancel : Cancels a /pvp toggle provided the warmup time hasn't passed.
-* /pvplist : Shows a list of playernames with their current PvP Mode status and the player proximity for players with PvP Mode ON. Text format is in red for players with PvP Mode ON, and green for PvP Mode OFF.
+* /pvp info : Displays PvP status information.
+* /pvplist all : Shows a list of all names of players in-game with their current PvP Mode status and the player proximity and direction for players with PvP Mode ON and spy function enabled. Text format is in red for players with PvP Mode ON, and green for PvP Mode OFF.
+* /pvplist : Shows only players with PvP Mode ON, in order of proximity to command sender.
+* /pvplist <count> : Shows the first <count> players of the list.
 * /pvphelp : Displays commands with brief explanation and values of configuration options.
+* /pvphelp <command> : Displays more detailed information on the specified <command>.
 Only for server operators:
-* /pvpadmin [playername] : Toggles the PvP mode of the specified player. 
-* /pvpconfig : Displays configuration data.
+* /pvpadmin <player> : Toggles the PvP mode of the specified <player>.
+* /pvpadmin info <player> : Displays PvP status information of specified <player>.
+* /pvpconfig display : Displays configuration data.
 
 # Config
+The config file 'pvp-mode.cfg' holds many configurable options. See the explanation provided with each option in that file to learn more on those options. The list below shows only the main settings.
 Configurable settings (with default values):
 * "Cooldown (seconds)"=900
-* "Warmup (seconds)"=300
+* "Warmup on-off (seconds)"=300
+* "Warmup off-on (seconds)"=30
+* "PvP combat timer (seconds)"=45
 * "Proximity info"=true
 * "Distance Rounding Factor"=100
+* "Show direction"=true
 * "PvP event duration since last hit (seconds)"=30
 * "Blocking of FT during PvP"=true
 * "PvP Mode override check interval (seconds)"=10
@@ -95,11 +104,10 @@ Configurable settings (with default values):
 * "PvP logging handlers"=csv
 * "Command blacklist"=
 * "Enable partial inventory loss"= true
-* "Items dropped from armour slots"=1
-* "Items dropped from hotbar slots"=2
+* Various settngs to control drops of each of the 3 types of inventory, separately configurable for death events caused by PvE or PvP.
+* Various sttings to control compatibility with other mods that may be installed on a server.
 
 # Permission nodes
-
 Nodes are accessible by both the ForgeEssentials mod and the plugins Essentials, PermissionsEx and GroupManager.
 
 Operator level permissions:
