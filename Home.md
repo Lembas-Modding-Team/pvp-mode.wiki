@@ -28,23 +28,50 @@ Other, derived objectives are:
 More specific info is provided below.
 
 ## Implemented
+
+### Basic Features
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
 * Enables operators to override PvP Mode status.
-* Enables users to see the PvP Mode of all players in-game via /pvplist.
+* Enables users to see the PvP Mode of all players in-game and their status via /pvplist.
+* Enables users and operators to see player PvP Mode status via /pvp(admin) info.
 * Prevents hired NPCs of players with PvP Mode OFF to attack other players and their hired NPCs.
 * Prevents hired NPCs of players with PvP Mode ON to attack players with PvP Mode OFF, and their hired NPCs.
 * When players with gamemode 1 and/or flight engage in PvP, PvP Mode is automatically switched to OFF. This is shown via /pvplist.
+* Customisable settings via a config file for the cooldown and warmup timers controlling usage of /pvp. Warmup timers for opting in or out of PvP can be set separately.
 * Player proximity and direction intelligence: Players with PvP Mode ON and a spy function (or 'little birds') enabled, get info on the approximate distance between them and other players with PvP Mode ON, via /pvplist. The distance shown is rounded up to units of 100 blocks and the direction is given as one of 8 main wind directions. This simulates the availability of 'little birds' or spies in the field, providing intelligence to the player. Players with PvP Mode ON can have the spy function enabled by default, or they can be empowered to activate or deactivate their 'little birds' themselves. When players are enabled to toggle spies on/off, via '/pvp spy', they will only be able to get proximity and direction info on other players who also have their spies activated.
-* Customisable settings via a config file for: cooldown and warmup timers and to enable/disable player proximity info and set its accuracy. Warmup timers for opting in or out of PvP can be set separately.
+
+### PvP Event Control
 * A combat logger, registering when which player or hired unit hit which other player or hired unit with what weapon. The config provides options to select csv or simple log files, and definition of field separators.
 * Blocking of use of /pvp and any teleportation within a set time after initiation of PvP combat. This holds for Fast transport by the LOTRmod. Blocking of other means of teleportation depends on a command blacklist which can be defined in the config.
 * Item drops upon knockout: Instead of either keepInventory ON or OFF, players lose a configurable number of random parts of their armour and/or of their hotbar and/or of their main inventory slots. The number of each can be defined in the config and this can be defined separately for death events caused by PvE or by PvP (including indirect PvP via hired NPCs). Recommended values are 1-2 armour items, 2-4 hotbar items and 3-9 main inventory items. For this to be effective, gamerule keepInventory must be set to true.
-* A LOTRmod compatible 'enemy biome forced PvP Mode ON' feature. Dependent on the biome a player is in, and the players alignment with the faction supposed to control said biome, the mod overrides the PvP Mode of the player and forces it ON. The mod provides two default config files for this feature: one basic one including all biomes that can be considered under 'control' of their home factions, and an extended one that assumes a wider reach of faction spies.
+
+### LOTRmod Compatibility
+* A LOTRmod compatible 'enemy biome forced PvP Mode ON' feature. Dependent on the biome a player is in, and the players alignment with the faction supposed to control said biome, the mod overrides the PvP Mode of the player and forces it ON. The mod provides two default config files for this feature: one basic one including all biomes that can be considered under 'control' of their home factions, and an extended one that assumes a wider reach of faction spies. The default config file used for this purpose is created in the config folder of a server: 'pvpmode_lotr_enemy_biomes.txt'.
+* To help server management manage and communicate on the enemy biomes feature, the mod creates three files in the root folder of the server: 'lotr_mod_biome_ids.txt', 'extended_enemy_biomes.txt' and 'default_enemy_biomes_map.png'.
+* Players can optionally drop their skulls when killed with a weapon with "headhunter" even if keepInventory is on.
+
+### cSiegeMode mod Compatibility
+* The PvP mode is forced to on upon entering sieges.
+* The partial inventory loss doesn't apply for players in sieges.
+* PvP logging can be disabled for players in a siege.
+* Players in a siege don't send or receive proximity and direction information.
+* Players in a siege are displayed further down on the PvP list.
+
+### SuffixForge Compatibility
+* A configurable option to prevent items marked with 'Soulbound' to be dropped when the partial inventory loss feature is enabled.
+
+### Server Management
+* Various customisable settings for the abovementioned features in the general config file for the mod: 'pvp-mode.cfg'.
 
 ## Planned
 This list only shows main features. More detailed additions and improvements can be found in the issues dealt with in the GitHub workspace. With all new features, we strive for optimal configurability by server management.
-* _Full compatibility with the SiegeMode mod._
-* _A system to limit the use of gear in PvP to specified items dependent on player alignment. Examples: 1) If player has positive alignment with Mordor, use of any elven gear will disable PvP. 2) Only if player has over +500 alignment with Rohan, player can use Marshall armour in PvP. 3) Use of any piece of mithril gear will disable PvP._
+Work has been defined for v2.0.0-BETA, which has no expected release date yet. That version is focuses on a number of long planned improvements, some of which require restructring of the mod. The mod will improve with respect to interfacing and performance as well. Most noteworthy planned changes for now are:
+
+* _Custom PvP override zones/biomes: forcing either PvP Mode ON or OFF. For example to make The Shire biome(s) a permanent PvP free zone or to create temporary war zones around builds where PvP Mode is forced ON._
+* _Gear and item allowance for PvP: when PvP Mode ON, specified gear and items cannot be used. For example to make players not use any vanilla potions in PvP, or Mithril armour, or block usage of Orc Draught for players with negative alignment with either of the orcish factions._
+* _Priorisation of items types for dropping upon death. This could imply weapons have a higher chance of dropping upon death by PvP combat than any other items in the hotbar or main inventory._
+* _Several mechanics preventing abuse / by-passing of PvP Mode OFF for players._
+* _Enabling servers to set minimum cooldown time for FT with the LOTRmod, independent of the maximum._
 
 # Commands
 * /pvp : Toggles the PvP mode of the command user.
@@ -89,4 +116,4 @@ Player level permissions:
 See our defined projects and issues in this GitHub portal for more detailed info on next releases, planned features and issues we have ackowledged and wish to deal with.
 
 Original idea and description of the mod: [PvP Mode v3 - functional description](https://www.dropbox.com/s/ese010mvy6p9dtv/PvP%20Mode%20-%20version%203.docx?dl=0).
-This document is already outdated as our wishlist has grown rapidly since its last revision. It might be updated with new insights and planned features as the mod develops in some near future.
+This document has become outdated as our wishlist has grown rapidly since its last revision. It might be updated with new insights and planned features as the mod develops in some near future.
