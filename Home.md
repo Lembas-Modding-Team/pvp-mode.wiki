@@ -2,7 +2,7 @@
 
 This wiki provides info on the features, commands and related aspects of the PvP-Mode mod. It is updated as the mod develops.
 
-# Objectives
+# [Objectives](https://github.com/VulcanForge/pvp-mode/wiki/Objectives)
 
 * Main objective is to create and manage two distinguishable gameplay modes for players on LOTRmodded minecraft servers: PvP-Mode ON and OFF. This is based on the notion that players usually consciously make a choice for their gameplay to be PvP or non-PvP focussed, and this can change on a regular but not very frequent basis. Dependent on this choice they will plan and undertake quite different activities and the nature of their (roleplay) interaction with other players can differ very significantly. We want to offer players in either of these gameplay modes the best experience.
 
@@ -14,7 +14,7 @@ Other, derived objectives are:
 
 * Strongly reduce the work from server staff involved with meddling disputes about many PvP related issues that occur between players. A side effect is that also the number of rules used to manage PvP should decrease.
 
-# Main features
+# [Features](https://github.com/VulcanForge/pvp-mode/wiki/Features)
 
 ## Requirements
 * Minecraft 1.7.10
@@ -75,7 +75,7 @@ Work has been defined for v2.0.0-BETA, which has no expected release date yet. T
 * _Several mechanics preventing abuse / by-passing of PvP Mode OFF for players._
 * _Enabling servers to set minimum cooldown time for FT with the LOTRmod, independent of the maximum._
 
-# Commands
+# [Commands](https://github.com/VulcanForge/pvp-mode/wiki/Commands)
 * /pvp : Toggles the PvP mode of the command user.
 * /pvp cancel : Cancels a /pvp toggle provided the warmup time hasn't passed.
 * /pvp info : Displays PvP status information.
@@ -90,7 +90,7 @@ Only for server operators:
 * /pvpadmin info [player] : Displays PvP status information of specified [player].
 * /pvpconfig display : Displays configuration data.
 
-# Config
+# [Configuration](https://github.com/VulcanForge/pvp-mode/wiki/Configuration)
 The config file 'pvp-mode.cfg' holds many configurable options. See the explanation provided with each option in that file to learn more on those options. The list below shows only the main settings.
 Configurable settings (with default values):
 * "Cooldown (seconds)"=900
@@ -111,7 +111,7 @@ Configurable settings (with default values):
 * Various settings to control compatibility with other mods that may be installed on a server.
 * Settings to control global chat message format for the mod.
 
-# Permission nodes
+# [Permissions](https://github.com/VulcanForge/pvp-mode/wiki/Permissions)
 Nodes are accessible by both the ForgeEssentials mod and the plugins Essentials, PermissionsEx and GroupManager.
 
 Operator level permissions:
