@@ -1,6 +1,6 @@
 # Welcome to the PvP Mode mod wiki!
 
-This wiki provides info on the features, commands and related aspects of the PvP-Mode mod. It is updated as the mod develops.
+This wiki provides info on the features, commands and related aspects of the PvP Mode mod. It is updated as the mod develops.
 
 # [Objectives](https://github.com/VulcanForge/pvp-mode/wiki/Objectives)
 
