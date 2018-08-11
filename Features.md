@@ -15,6 +15,7 @@ More specific info is provided below.
 
 ### Basic Features
 * Enables players to toggle their PvP Mode ON or OFF. The default is OFF.
+* Allows server staff to disable PvP Mode toggling entirely and set a default PvP Mode for the entire server.
 * Enables operators to override PvP Mode status.
 * Enables users to see the PvP Mode of all players in-game and their status via /pvplist.
 * Enables users and operators to see player PvP Mode status via /pvp(admin) info.
@@ -31,6 +32,7 @@ More specific info is provided below.
 
 ### LOTRmod Compatibility
 * A LOTRmod compatible 'enemy biome forced PvP Mode ON' feature. Dependent on the biome a player is in, and the players alignment with the faction supposed to control said biome, the mod overrides the PvP Mode of the player and forces it ON. The mod provides two default config files for this feature: one basic one including all biomes that can be considered under 'control' of their home factions, and an extended one that assumes a wider reach of faction spies. The default config file used for this purpose is created in the config folder of a server: 'pvpmode_lotr_enemy_biomes.txt'.
+* In a similar way, server staff can also define safe biomes, where the PvP Mode for all players is forced OFF. The default config file used for this purpose is created in the config folder of a server: 'pvpmode_lotr_safe_biomes.txt'.
 * To help server management manage and communicate on the enemy biomes feature, the mod creates three files in the root folder of the server: 'lotr_mod_biome_ids.txt', 'extended_enemy_biomes.txt' and 'default_enemy_biomes_map.png'.
 * Players can optionally drop their skulls when killed with a weapon with "headhunter" even if keepInventory is on.
 
@@ -47,7 +49,7 @@ More specific info is provided below.
 ### Utilities and Server Management
 * Full tab-completion support for all commands.
 * Various customisable settings for the abovementioned features in the general config file for the mod: 'pvp-mode.cfg'.
-* Global chat messages are now prefixed with a configurable prefix.
+* Global chat messages can be surpressed and are prefixed with a configurable prefix.
 
 ## Planned
 This list only shows main features. More detailed additions and improvements can be found in the issues dealt with in the GitHub workspace. With all new features, we strive for optimal configurability by server management.
