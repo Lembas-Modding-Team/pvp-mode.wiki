@@ -1,4 +1,4 @@
-# Welcome to the PvP-Mode wiki!
+# Welcome to the PvP Mode mod wiki!
 
 This wiki provides info on the features, commands and related aspects of the PvP-Mode mod. It is updated as the mod develops.
 
