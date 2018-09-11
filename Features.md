@@ -59,5 +59,6 @@ Work has been defined for v2.0.0-BETA, which has no expected release date yet. T
 * _Gear and item allowance for PvP: when PvP Mode ON, specified gear and items cannot be used. For example to make players not use any vanilla potions in PvP, or Mithril armour, or block usage of Orc Draught for players with negative alignment with either of the orcish factions._
 * _Priorisation of items types for dropping upon death. This could imply weapons have a higher chance of dropping upon death by PvP combat than any other items in the hotbar or main inventory._
 * _Several mechanics preventing abuse / by-passing of PvP Mode OFF for players._
+* _The possibility to force PvP Mode ON for a configurable perido of time after teleportation or entering the game._
 * _Creation of temporary event zones where PvP Mode is either forced ON or OFF._
-* _The possibility to force Map Location ON for players with PvP Mode ON_
+* _The possibility to force Map Location ON for players with PvP Mode ON._
