@@ -8,7 +8,7 @@
 ## Compatibility
 * LOTRmod v34.2: Features taking into account hired NPC's, biomes and alignment and partial inventory drops.
 * SiegeMode mod v1.0: Adjustments upon joining sieges.
-* SuffixForge v2.1-v2.4: Partial inventory drop taking into account Soulbound items.
+* SuffixForge v2.4: Partial inventory drop taking into account Soulbound items.
 More specific info is provided below.
 * Ender IO 1.7.10-2.3.0.429_beta: Partial inventory drop taking into account Soulbound items.  
 * DeathCraft 1.12a: Partial inventory drop will be disposed in the death chest created by this plugin.
