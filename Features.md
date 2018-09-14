@@ -6,7 +6,7 @@
 * Java 8
 
 ## Compatibility
-* LOTRmod v34.2: Features taking into account hired NPC's, biomes and alignment and partial inventory drops.
+* LOTRmod v34.3: Features taking into account hired NPC's, biomes and alignment and partial inventory drops.
 * SiegeMode mod v1.0: Adjustments upon joining sieges.
 * SuffixForge v2.4: Partial inventory drop taking into account Soulbound items.
 More specific info is provided below.
@@ -37,7 +37,6 @@ More specific info is provided below.
 * A LOTRmod compatible 'enemy biome forced PvP Mode ON' feature. Dependent on the biome a player is in, and the players alignment with the faction supposed to control said biome, the mod overrides the PvP Mode of the player and forces it ON. The mod provides two default config files for this feature: one basic one including all biomes that can be considered under 'control' of their home factions, and an extended one that assumes a wider reach of faction spies. The default config file used for this purpose is created in the config folder of a server: 'pvpmode_lotr_enemy_biomes.txt'.
 * In a similar way, server staff can also define safe biomes, where the PvP Mode for all players is forced OFF. The default config file used for this purpose is created in the config folder of a server: 'pvpmode_lotr_safe_biomes.txt'.
 * To help server management manage and communicate on the enemy biomes feature, the mod creates three files in the root folder of the server: 'lotr_mod_biome_ids.txt', 'extended_enemy_biomes.txt' and 'default_enemy_biomes_map.png'.
-* Players can optionally drop their skulls when killed with a weapon with "headhunter" even if keepInventory is on.
 
 ### SiegeMode mod Compatibility
 * The PvP mode is forced to on upon entering sieges.
