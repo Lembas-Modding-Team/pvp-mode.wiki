@@ -12,3 +12,4 @@ Only for server operators:
 * /pvpadmin [player] : Toggles the PvP mode of the specified [player].
 * /pvpadmin info [player] : Displays PvP status information of specified [player].
 * /pvpconfig display : Displays configuration data.
+* /soulbound : Tags the item held as 'Soulbound', preventing it to be dropped upon a player death event.
