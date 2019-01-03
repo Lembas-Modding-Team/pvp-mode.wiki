@@ -3,6 +3,7 @@ Nodes are accessible by both the ForgeEssentials mod and the plugins Essentials,
 Operator level permissions:
 * pvpmode.command.pvpcommandadmin
 * pvpmode.command.pvpcommandconfig
+* pvpmode.command.soulboundcommand
 
 Player level permissions:
 * pvpmode.command.pvpcommand
