@@ -6,7 +6,7 @@
 * Java 8
 
 ## Compatibility
-* LOTRmod v34.3: Features taking into account hired NPC's, biomes and alignment and partial inventory drops.
+* LOTRmod+36.8: Features taking into account hired NPC's, biomes and alignment and partial inventory drops.
 * SiegeMode mod v1.0: Adjustments upon joining sieges.
 * SuffixForge v2.4: Partial inventory drop taking into account Soulbound items.
 More specific info is provided below.
